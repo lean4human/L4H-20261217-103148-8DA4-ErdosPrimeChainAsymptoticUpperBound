@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-103148-8DA4-ErdosPrimeChainAsymptoticUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5eb7c2541da67b2086fcbf0828d73b242aa77911452e692a9d067785a4da6b09",
+      "source": {
+        "revision": "281678d5d67b524d7be5f61f743cb9c287e94458",
+        "path": "README.md",
+        "sha256": "66602c72b97952db983c34f7d220a7a39d0f26152f69745900b38c954b0d2f15",
+        "authors": [
+          "Thomas F. Bloom"
+        ],
+        "locator": "Erdős Problems #695, problem text at the content anchor, second question.",
+        "prior_credit": "Thomas F. Bloom edited the precise indexed question in Erdős Problems. Paul Erdős formulated the 1979 fixed-epsilon precursor with a strict bound and unclear quantifier order. The Formal Conjectures Authors recorded a variant that imposes the bound at every index."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist an infinite prime chain $(p_k)_{k\\geq 1}$ and a real sequence $(\\varepsilon_k)_{k\\geq 1}$ with $\\varepsilon_k\\to 0$ such that, for every sufficiently large integer $k$,\n\n$$\np_k \\leq \\exp\\!\\left(k(\\log k)^{1+\\varepsilon_k}\\right).\n$$",
+          "title": "An asymptotic upper bound for an infinite prime chain",
+          "value": "The Lean proposition asks whether a single infinite prime chain admits the indexed growth bound for every sufficiently large index with one real error sequence tending to zero."
+        },
+        "zh": {
+          "statement": "是否存在一条无穷素数链 $(p_k)_{k\\geq 1}$ 和一个实数列 $(\\varepsilon_k)_{k\\geq 1}$，满足 $\\varepsilon_k\\to 0$，且对每个充分大的整数 $k$ 都有\n\n$$\np_k \\leq \\exp\\!\\left(k(\\log k)^{1+\\varepsilon_k}\\right).\n$$",
+          "title": "无穷素数链的渐近增长上界",
+          "value": "Lean 命题询问是否存在同一条无穷素数链和一列趋零的实数误差，使该增长上界对每个充分大的下标都成立。"
+        }
+      }
+    }
+  }
 }
